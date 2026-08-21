@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Raíz &amp; Vidrio — Pipas y accesorios para cannabis legal</title>
+  <meta name="description" content="Tienda de pipas de vidrio soplado, madera, silicona y accesorios para el consumo de cannabis donde su uso es legal. Venta exclusiva a mayores de edad.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+</head>
+<body>
+
+  <!-- ============ Verificación de edad ============ -->
+  <div class="puerta" id="puerta" hidden>
+    <div class="puerta__caja" role="dialog" aria-modal="true" aria-labelledby="puerta-titulo">
+      <p class="puerta__marca">Raíz &amp; Vidrio</p>
+      <h1 id="puerta-titulo">¿Tienes la edad legal?</h1>
+      <p>Vendemos accesorios para fumar destinados exclusivamente a personas adultas, en territorios donde el consumo de cannabis es legal.</p>
+      <div class="puerta__acciones">
+        <button class="btn btn--primario" id="puerta-si">Sí, soy mayor de edad</button>
+        <button class="btn btn--fantasma" id="puerta-no">No</button>
+      </div>
+      <p class="puerta__rechazo oculto" id="puerta-rechazo">Lo sentimos: no podemos mostrarte el catálogo. Vuelve cuando alcances la edad legal de tu país.</p>
+      <p class="puerta__aviso">Al continuar confirmas que cumples la edad mínima de tu jurisdicción (18 o 21 años según el país) y que el uso que darás a estos productos es legal donde resides.</p>
+    </div>
+  </div>
+
+  <!-- ============ Cabecera ============ -->
+  <header class="cabecera">
+    <div class="contenedor cabecera__interior">
+      <a class="marca" href="#inicio">Raíz <span>&amp;</span> Vidrio</a>
+      <nav class="nav">
+        <a href="#catalogo">Catálogo</a>
+        <a href="#materiales">Materiales</a>
+        <a href="#legal">Marco legal</a>
+        <a href="#faq">Preguntas</a>
+      </nav>
+      <button class="carrito-btn" id="abrir-carrito" aria-label="Abrir el carrito">
+        Carrito
+        <span class="carrito-btn__cuenta" id="carrito-cuenta">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="inicio">
+
+    <!-- ============ Hero ============ -->
+    <section class="hero">
+      <div class="hero__fondo">
+        <img src="assets/img/00-hero.webp" width="1280" height="731"
+             alt="Colección de pipas artesanales sobre una superficie de pizarra oscura: dos pipas de vidrio soplado de colores, una pipa de madera, un pequeño bubbler de cristal y un grinder de aluminio, iluminados con una luz cálida lateral.">
+      </div>
+      <div class="contenedor">
+        <div class="hero__contenido">
+          <span class="etiqueta">Solo mayores de edad · Uso legal</span>
+          <h1>Piezas hechas a mano para <em>fumar mejor</em>.</h1>
+          <p class="hero__texto">Vidrio borosilicato soplado, madera de olivo, silicona irrompible. Seleccionamos pipas y accesorios de calidad para quienes consumen cannabis dentro de la ley de su país.</p>
+          <div class="hero__acciones">
+            <a class="btn btn--primario" href="#catalogo">Ver el catálogo</a>
+            <a class="btn btn--fantasma" href="#legal">Cómo compramos y vendemos</a>
+          </div>
+          <p class="hero__pie">Envío discreto en 48 h · Devolución 30 días · Verificación de edad en la entrega</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Garantías ============ -->
+    <section class="franja">
+      <div class="contenedor franja__grid">
+        <div class="franja__item"><strong>Vidrio de laboratorio</strong><span>Borosilicato 3.3, el mismo que el material de laboratorio.</span></div>
+        <div class="franja__item"><strong>Embalaje neutro</strong><span>Caja sin logotipos ni referencias al contenido.</span></div>
+        <div class="franja__item"><strong>Roturas cubiertas</strong><span>Si llega roto, te lo reponemos sin devolución.</span></div>
+        <div class="franja__item"><strong>Edad verificada</strong><span>Comprobación en la compra y firma en la entrega.</span></div>
+      </div>
+    </section>
+
+    <!-- ============ Catálogo ============ -->
+    <section class="seccion" id="catalogo">
+      <div class="contenedor">
+        <div class="seccion__cabecera">
+          <h2>El catálogo</h2>
+          <p>Siete piezas escogidas, no setecientas. Cada ficha incluye medidas reales, material y una descripción de la fotografía para que sepas exactamente qué estás viendo.</p>
+        </div>
+        <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoría"></div>
+        <div class="catalogo" id="catalogo-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============ Materiales ============ -->
+    <section class="seccion seccion--alt" id="materiales">
+      <div class="contenedor">
+        <div class="seccion__cabecera">
+          <h2>Cuatro materiales, cuatro usos</h2>
+          <p>No hay un material mejor que otro: hay uno que encaja con cómo y dónde fumas.</p>
+        </div>
+        <div class="legal-grid">
+          <article class="legal-tarjeta">
+            <h3>Vidrio borosilicato</h3>
+            <p>Sabor neutro y limpieza fácil. Aguanta cambios bruscos de temperatura sin fisurarse. Es frágil ante golpes: para casa, no para la mochila.</p>
+          </article>
+          <article class="legal-tarjeta">
+            <h3>Madera de olivo</h3>
+            <p>Añade un fondo aromático suave y se calienta despacio. Requiere limpieza en seco y una cazoleta metálica que aísle la brasa de la madera.</p>
+          </article>
+          <article class="legal-tarjeta">
+            <h3>Aluminio anodizado</h3>
+            <p>Casi indestructible y muy discreto. Se calienta rápido, así que va mejor en piezas pequeñas de una calada que en cazoletas grandes.</p>
+          </article>
+          <article class="legal-tarjeta">
+            <h3>Silicona alimentaria</h3>
+            <p>La opción para exteriores: se dobla, se pisa y no se rompe. Se lava en el lavavajillas y no retiene olores entre usos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Marco legal ============ -->
+    <section class="seccion" id="legal">
+      <div class="contenedor">
+        <div class="seccion__cabecera">
+          <h2>Cómo vendemos dentro de la ley</h2>
+          <p>Vendemos utensilios, no sustancias. Estas son las reglas que aplicamos a cada pedido, sin excepciones.</p>
+        </div>
+        <div class="legal-grid">
+          <article class="legal-tarjeta">
+            <h3>Solo mayores de edad</h3>
+            <p>Verificamos la edad al entrar, al pagar y en el momento de la entrega. El transportista pide documento de identidad y no deja el paquete a un menor.</p>
+          </article>
+          <article class="legal-tarjeta">
+            <h3>Solo donde es legal</h3>
+            <p>Enviamos únicamente a territorios donde la posesión de cannabis para uso adulto o medicinal está permitida. Si tu dirección queda fuera, el pedido se cancela y se reembolsa.</p>
+          </article>
+          <article class="legal-tarjeta">
+            <h3>No vendemos cannabis</h3>
+            <p>No comercializamos flores, extractos, semillas ni ninguna sustancia controlada. Nuestro catálogo son utensilios de fumar y accesorios de limpieza y conservación.</p>
+          </article>
+          <article class="legal-tarjeta">
+            <h3>Sin promesas médicas</h3>
+            <p>No atribuimos efectos terapéuticos a nuestros productos ni damos consejo sanitario. Si consumes cannabis con fines médicos, habla con tu profesional de referencia.</p>
+          </article>
+        </div>
+        <div class="aviso-fuerte">
+          <strong>Aviso importante.</strong> La legislación sobre cannabis cambia de un país a otro y, dentro de un mismo país, de una región a otra. Comprobar qué está permitido en tu lugar de residencia antes de comprar es responsabilidad tuya. Este sitio es una demostración de tienda: los precios, existencias y plazos son de ejemplo y no se procesan pagos reales.
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="seccion seccion--alt" id="faq">
+      <div class="contenedor">
+        <div class="seccion__cabecera">
+          <h2>Preguntas frecuentes</h2>
+          <p>Lo que más nos preguntan antes del primer pedido.</p>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>¿El paquete indica lo que hay dentro?</summary>
+            <p>No. Se envía en caja marrón sin marcas, y en el remitente aparece el nombre societario, no el de la tienda. En la factura sí figura el detalle de los artículos porque es obligatorio.</p>
+          </details>
+          <details>
+            <summary>¿Qué pasa si la pieza de vidrio llega rota?</summary>
+            <p>Nos mandas una foto del paquete y de la pieza en las 48 h siguientes a la entrega y te enviamos otra igual. No hace falta que devuelvas los restos.</p>
+          </details>
+          <details>
+            <summary>¿Cómo se limpia una pipa de vidrio?</summary>
+            <p>Alcohol isopropílico de 90° con un puñado de sal gruesa dentro, se agita cinco minutos y se aclara con agua caliente. Cada dos o tres usos basta para que no cambie el sabor.</p>
+          </details>
+          <details>
+            <summary>¿Enviáis a mi país?</summary>
+            <p>Solo a territorios donde el uso adulto o medicinal del cannabis es legal. Durante el pago comprobamos el código postal contra esa lista y te avisamos antes de cobrar nada.</p>
+          </details>
+          <details>
+            <summary>¿Puedo pagar contra reembolso?</summary>
+            <p>No. El pago se hace por adelantado con tarjeta o transferencia, entre otras cosas porque el repartidor necesita entregar el paquete previa comprobación del documento de identidad.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ Pie ============ -->
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie__grid">
+        <div>
+          <a class="marca" href="#inicio">Raíz <span>&amp;</span> Vidrio</a>
+          <p class="pie__texto">Utensilios para fumar seleccionados a mano. Venta exclusiva a personas adultas en territorios donde el cannabis es legal.</p>
+        </div>
+        <div>
+          <h3>Tienda</h3>
+          <ul>
+            <li><a href="#catalogo">Catálogo</a></li>
+            <li><a href="#materiales">Materiales</a></li>
+            <li><a href="#faq">Envíos y devoluciones</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Información</h3>
+          <ul>
+            <li><a href="#legal">Marco legal</a></li>
+            <li><a href="#legal">Política de edad</a></li>
+            <li><a href="#faq">Preguntas frecuentes</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pie__base">
+        <span>© <span id="anio"></span> Raíz &amp; Vidrio · Proyecto de demostración</span>
+        <span>Prohibida la venta a menores de edad</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ Modal de producto ============ -->
+  <div class="modal oculto" id="modal">
+    <div class="modal__caja" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+      <button class="modal__cerrar" id="modal-cerrar" aria-label="Cerrar ficha">×</button>
+      <div class="modal__grid" id="modal-contenido"></div>
+    </div>
+  </div>
+
+  <!-- ============ Carrito ============ -->
+  <div class="panel oculto" id="panel-carrito">
+    <button class="panel__velo" id="carrito-velo" aria-label="Cerrar el carrito"></button>
+    <aside class="panel__caja" role="dialog" aria-modal="true" aria-labelledby="carrito-titulo">
+      <div class="panel__cabecera">
+        <h2 id="carrito-titulo">Tu carrito</h2>
+        <button class="modal__cerrar" id="carrito-cerrar" style="position:static" aria-label="Cerrar el carrito">×</button>
+      </div>
+      <div class="panel__cuerpo" id="carrito-lineas"></div>
+      <div class="panel__pie">
+        <div class="total"><span>Total</span><strong id="carrito-total">0,00 €</strong></div>
+        <button class="btn btn--primario btn--bloque" id="finalizar">Finalizar compra</button>
+        <p class="panel__nota">Al finalizar se comprueba tu edad y el destino del envío. Esta demo no procesa pagos.</p>
+      </div>
+    </aside>
+  </div>
+
+  <div class="brindis" id="brindis" role="status" aria-live="polite"></div>
+
+  <script src="assets/js/productos.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
